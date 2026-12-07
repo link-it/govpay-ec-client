@@ -101,7 +101,7 @@ Coordinate Maven:
 </dependency>
 ```
 
-La versione non è gestita da govpay-bom: il progetto che usa la libreria la imposta da sé. La versione corrente di sviluppo è `2.0.3-SNAPSHOT` (pom su `main`); l'ultima pubblicata su Maven Central è `2.0.1`: la `2.0.2` non viene pubblicata e la prossima release sarà la `2.0.3`. Le versioni SNAPSHOT sono pubblicate su `https://central.sonatype.com/repository/maven-snapshots`. La linea `2.x` richiede Spring Boot 4 e Jackson 3; la linea `1.x` (ramo `1.x.x`) è per Spring Boot 3.
+La versione non è gestita da govpay-bom: il progetto che usa la libreria la imposta da sé. L'ultima versione pubblicata su Maven Central è `2.0.3` (la `2.0.2` non è stata pubblicata); le versioni di sviluppo (`-SNAPSHOT`, pom su `main`) hanno il numero della prossima release. Le versioni SNAPSHOT sono pubblicate su `https://central.sonatype.com/repository/maven-snapshots`. La linea `2.x` richiede Spring Boot 4 e Jackson 3; la linea `1.x` (ramo `1.x.x`) è per Spring Boot 3.
 
 La libreria porta con sé solo `spring-web` (per `RestTemplate`), `jackson-databind` 3 e `jakarta.annotation-api`, con le versioni del BOM; non dipende da Spring Boot, non ha auto-configurazioni né bean Spring: il client si costruisce nel codice.
 
